@@ -6,7 +6,8 @@
         "updater": "https:\/\/raw.githubusercontent.com\/KR0-N05\/Persona5Theme\/refs\/heads\/main\/Persona5.json"
     },
     "background": {
-        "url": "https:\/\/raw.githubusercontent.com\/KR0-N05\/Persona5Theme\/refs\/heads\/main\/P5.jpg"
+        "url": "https:\/\/raw.githubusercontent.com\/KR0-N05\/Persona5Theme\/refs\/heads\/main\/P5.jpg",
+        "blur_radius": 0.5
     },
     "fonts": {
         "*": "https:\/\/gitlab.com\/Grzesiek11\/aliucord-theme-mirror\/-\/raw\/master\/assets\/Lake&Pines\/Nunito-ExtraBold.ttf"
@@ -33,14 +34,18 @@
         "link_500": -264237350,
         "primary_dark_200": -1,
         "white_500": -1,
-        "primary_300": -8482671
+        "primary_300": -8482671,
+        "brand_new_260": -61696,
+        "uikit_btn_bg_color_selector_red": -8184040,
+        "primary_dark_630": 402653184
     },
     "drawable_tints": {
         "ic_sidebar_notifications_on_dark_24dp": -2673622,
         "ic_sidebar_notifications_off_dark_24dp": -239325659,
         "ic_sidebar_pins_off_dark_24dp": -2673622,
         "ic_sidebar_pins_on_dark_24dp": -2673622,
-        "ic_thread": -2673622
+        "ic_thread": -2673622,
+        "design_bottom_navigation_item_background": -1644826
     },
     "raws": {}
 }
